@@ -1,4 +1,4 @@
-# beginnerBruh 🧭
+# beginnerBruh 𓂀
 Local-only code onboarding assistant: pick a folder, get an overview, workflow diagrams with an example flow,
 and chat with the code. Everything runs on your machine via Ollama. No code leaves it.
 
